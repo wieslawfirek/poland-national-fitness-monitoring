@@ -1,6 +1,8 @@
 # National Monitoring of Physical Fitness in Polish Schoolchildren
 
-**Supplementary research materials for the Sportowe Talenty programme**
+**AI4EDU-SPORT Research Lab | WF z AWF project**
+
+Supplementary research materials on physical fitness monitoring based on data from the Sportowe Talenty programme.
 
 This repository is intended to accompany the scientific report on physical fitness monitoring among Polish schoolchildren. It will contain selected, verified supplementary results and reference materials, rather than a full archive of the research project.
 
