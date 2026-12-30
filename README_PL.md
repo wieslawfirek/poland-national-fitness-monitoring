@@ -1,6 +1,8 @@
 # Krajowy monitoring sprawności fizycznej polskich uczniów
 
-**Materiały uzupełniające do raportu naukowego programu Sportowe Talenty**
+**AI4EDU-SPORT Research Lab | Projekt WF z AWF**
+
+Materiały uzupełniające do raportu badawczego dotyczącego monitoringu sprawności fizycznej na podstawie danych programu Sportowe Talenty.
 
 Repozytorium będzie zawierało wybrane, zweryfikowane materiały uzupełniające do raportu badawczego. Nie jest archiwum całego projektu ani publiczną bazą danych uczniów.
 
