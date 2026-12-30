@@ -1,0 +1,33 @@
+# Local analysis data and potentially sensitive datasets
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.feather
+*.arrow
+*.rds
+*.RData
+*.Rhistory
+*.sav
+*.dta
+*.sas7bdat
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+__pycache__/
+.ipynb_checkpoints/
+.Rproj.user/
+.venv/
+venv/
