@@ -1,0 +1,32 @@
+model_id,test,sex,parameter,formula,link,parameter_EDF
+beep_dz_BCT_pb107_final_all_B4e6_v1,beep,dz,mu,"y ~ pb(age_decimal, df = 7, inter = 10)",log,9.000000204572151
+beep_dz_BCT_pb107_final_all_B4e6_v1,beep,dz,sigma,"~pb(age_decimal, df = 2, inter = 10)",log,3.999999958990827
+beep_dz_BCT_pb107_final_all_B4e6_v1,beep,dz,nu,~1,identity,1
+beep_dz_BCT_pb107_final_all_B4e6_v1,beep,dz,tau,~1,log,1
+standing_long_jump_cm_ch_BCT_pb107_primary_all,standing_long_jump_cm,ch,mu,"y ~ pb(age_decimal, df = 7, inter = 10)",log,8.99999962152345
+standing_long_jump_cm_ch_BCT_pb107_primary_all,standing_long_jump_cm,ch,sigma,"~pb(age_decimal, df = 2, inter = 10)",log,3.99999997968724
+standing_long_jump_cm_ch_BCT_pb107_primary_all,standing_long_jump_cm,ch,nu,~1,identity,1
+standing_long_jump_cm_ch_BCT_pb107_primary_all,standing_long_jump_cm,ch,tau,~1,log,1
+shuttle_run_10x5_sec_dz_BCT_pb107_primary_all,shuttle_run_10x5_sec,dz,mu,"y ~ pb(age_decimal, df = 7, inter = 10)",log,9.00000010353846
+shuttle_run_10x5_sec_dz_BCT_pb107_primary_all,shuttle_run_10x5_sec,dz,sigma,"~pb(age_decimal, df = 2, inter = 10)",log,3.99999993135891
+shuttle_run_10x5_sec_dz_BCT_pb107_primary_all,shuttle_run_10x5_sec,dz,nu,~1,identity,1
+shuttle_run_10x5_sec_dz_BCT_pb107_primary_all,shuttle_run_10x5_sec,dz,tau,~1,log,1
+shuttle_run_10x5_sec_ch_BCT_pb107_primary_all,shuttle_run_10x5_sec,ch,mu,"y ~ pb(age_decimal, df = 7, inter = 10)",log,9.00000015919504
+shuttle_run_10x5_sec_ch_BCT_pb107_primary_all,shuttle_run_10x5_sec,ch,sigma,"~pb(age_decimal, df = 2, inter = 10)",log,3.99999995215232
+shuttle_run_10x5_sec_ch_BCT_pb107_primary_all,shuttle_run_10x5_sec,ch,nu,~1,identity,1
+shuttle_run_10x5_sec_ch_BCT_pb107_primary_all,shuttle_run_10x5_sec,ch,tau,~1,log,1
+plank_sec_dz_BCT_pb107_primary_all,plank_sec,dz,mu,"y ~ pb(age_decimal, df = 7, inter = 10)",log,8.99999754626572
+plank_sec_dz_BCT_pb107_primary_all,plank_sec,dz,sigma,"~pb(age_decimal, df = 2, inter = 10)",log,3.99999994707139
+plank_sec_dz_BCT_pb107_primary_all,plank_sec,dz,nu,~1,identity,1
+plank_sec_dz_BCT_pb107_primary_all,plank_sec,dz,tau,~1,log,1
+plank_sec_ch_BCT_pb104_primary_all,plank_sec,ch,mu,"y ~ pb(age_decimal, df = 4, inter = 10)",log,5.99997298995853
+plank_sec_ch_BCT_pb104_primary_all,plank_sec,ch,sigma,"~pb(age_decimal, df = 2, inter = 10)",log,3.99999996378405
+plank_sec_ch_BCT_pb104_primary_all,plank_sec,ch,nu,~1,identity,1
+plank_sec_ch_BCT_pb104_primary_all,plank_sec,ch,tau,~1,log,1
+standing_long_jump_cm_dz_BCCG_LMS1_primary_final_all_B4e1,standing_long_jump_cm,dz,mu,"y ~ pb(age_decimal, df = 4, inter = 10)",log,6.00000008953386
+standing_long_jump_cm_dz_BCCG_LMS1_primary_final_all_B4e1,standing_long_jump_cm,dz,sigma,"~pb(age_decimal, df = 2, inter = 10)",log,3.99999997668842
+standing_long_jump_cm_dz_BCCG_LMS1_primary_final_all_B4e1,standing_long_jump_cm,dz,nu,~1,identity,1
+ch_BCPE_final_all_clean_v3,beep,ch,mu,"y ~ pb(age_decimal, df = 7, inter = 10)",log,9.00000014843825
+ch_BCPE_final_all_clean_v3,beep,ch,sigma,"~pb(age_decimal, df = 2, inter = 10)",log,3.99997912510479
+ch_BCPE_final_all_clean_v3,beep,ch,nu,~1,identity,1
+ch_BCPE_final_all_clean_v3,beep,ch,tau,~1,log,1

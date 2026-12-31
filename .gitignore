@@ -1,4 +1,4 @@
-# Local analysis data and potentially sensitive datasets
+# Keep restricted/local files out; only specifically reviewed tables are allowed below.
 *.duckdb
 *.duckdb.wal
 *.db
@@ -21,8 +21,6 @@
 *.7z
 *.tar
 *.gz
-
-# Local environments and credentials
 .env
 .env.*
 !.env.example
@@ -31,3 +29,46 @@ __pycache__/
 .Rproj.user/
 .venv/
 venv/
+!/01_Centile_References/centiles_annual.csv
+!/01_Centile_References/centiles_decimal.csv
+!/01_Centile_References/centiles_monthly.csv
+!/01_Centile_References/development_calibration.csv
+!/01_Centile_References/final_model_calibration.csv
+!/01_Centile_References/final_model_residuals.csv
+!/01_Centile_References/model_formulae.csv
+!/01_Centile_References/model_parameters_daily.csv.gz
+!/01_Centile_References/model_specifications.csv
+!/01_Centile_References/operational_cutoffs.csv
+!/01_Centile_References/reference_sample_sizes.csv
+!/02_Health_Criteria/beep_age_contrasts_2025.csv
+!/02_Health_Criteria/beep_age_sex_region.csv
+!/02_Health_Criteria/beep_annual_comparison.csv
+!/02_Health_Criteria/beep_between_year_standardization.csv
+!/02_Health_Criteria/beep_health_thresholds.csv
+!/02_Health_Criteria/beep_ipw_2025.csv
+!/02_Health_Criteria/beep_mnar_2025.csv
+!/02_Health_Criteria/beep_model_coefficients_2025.csv
+!/02_Health_Criteria/beep_model_fit_2025.csv
+!/02_Health_Criteria/beep_regional_standardized_2025.csv
+!/02_Health_Criteria/beep_standard_weights.csv
+!/02_Health_Criteria/sensitivity_strict_sex_annual.csv
+!/02_Health_Criteria/sensitivity_strict_sex_differences.csv
+!/02_Health_Criteria/sensitivity_strict_sex_standardization.csv
+!/02_Health_Criteria/slj_age_sex_region_2025.csv
+!/02_Health_Criteria/slj_descriptive_2025.csv
+!/02_Health_Criteria/slj_health_thresholds.csv
+!/02_Health_Criteria/slj_ipw_2025.csv
+!/02_Health_Criteria/slj_mnar_2025.csv
+!/02_Health_Criteria/slj_model_coefficients_2025.csv
+!/02_Health_Criteria/slj_model_fit_2025.csv
+!/02_Health_Criteria/slj_model_predictions_2025.csv
+!/02_Health_Criteria/slj_regional_standardized_2025.csv
+!/03_Longitudinal_Tracking/health_transitions.csv
+!/03_Longitudinal_Tracking/health_transitions_by_age_sex.csv
+!/03_Longitudinal_Tracking/ipw_sensitivity.csv
+!/03_Longitudinal_Tracking/rank_profile_transitions.csv
+!/03_Longitudinal_Tracking/rank_tracking_by_age_sex.csv
+!/03_Longitudinal_Tracking/raw_change.csv
+!/04_Data_Completeness/completeness_age_sex.csv
+!/04_Data_Completeness/completeness_national.csv
+!/04_Data_Completeness/completeness_region.csv

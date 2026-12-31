@@ -1,0 +1,4 @@
+Scenariusz,Efektywne N,M zmiany,Pearson,Spearman,Niski→niski %,Wysoki→wysoki %
+Bez wag,2 076 364,"2,356","0,6719","0,6606","55,31","60,26"
+IPW,2 001 989,"2,169","0,6693","0,6575","55,16","60,08"
+"IPW, limit p99",2 007 630,"2,179","0,6692","0,6574","55,16","60,08"

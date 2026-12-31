@@ -1,0 +1,9 @@
+id,test,sex,family,n_reference,EDF,converged,age_min,age_max,population_version,norms_version,reference_year,mu_df_target,sigma_df_target
+beep_dz_BCT_pb107_final_all_B4e6_v1,beep,dz,BCT,1298370,15.00000016356298,True,10.00136892539357,19.99726214921287,ST2025_B4e3_v1,ST2025_B4e6_v1,2025,7,2
+standing_long_jump_cm_ch_BCT_pb107_primary_all,standing_long_jump_cm,ch,BCT,1459558,14.99999960121069,True,10.00136892539357,19.99726214921287,ST2025_B4e3_v1,ST2025_B4e6_v1,2025,7,2
+shuttle_run_10x5_sec_dz_BCT_pb107_primary_all,shuttle_run_10x5_sec,dz,BCT,1323670,15.00000003489737,True,10.00136892539357,19.99726214921287,ST2025_B4e3_v1,ST2025_B4e6_v1,2025,7,2
+shuttle_run_10x5_sec_ch_BCT_pb107_primary_all,shuttle_run_10x5_sec,ch,BCT,1438294,15.00000011134736,True,10.00136892539357,19.99726214921287,ST2025_B4e3_v1,ST2025_B4e6_v1,2025,7,2
+plank_sec_dz_BCT_pb107_primary_all,plank_sec,dz,BCT,1334137,14.99999749333711,True,10.00136892539357,19.99726214921287,ST2025_B4e3_v1,ST2025_B4e6_v1,2025,7,2
+plank_sec_ch_BCT_pb104_primary_all,plank_sec,ch,BCT,1439457,11.99997295374258,True,10.00136892539357,19.99726214921287,ST2025_B4e3_v1,ST2025_B4e6_v1,2025,4,2
+standing_long_jump_cm_dz_BCCG_LMS1_primary_final_all_B4e1,standing_long_jump_cm,dz,BCCG,1346881,11.00000006622228,True,10.00136892539357,19.99726214921287,ST2025_B4e3_v1,ST2025_B4e6_v1,2025,4,2
+ch_BCPE_final_all_clean_v3,beep,ch,BCPE,1416763,14.99997927354303,True,10.00136892539357,19.99726214921287,ST2025_B4e3_v1,ST2025_B4e6_v1,2025,7,2

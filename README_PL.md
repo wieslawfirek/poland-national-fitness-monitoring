@@ -1,30 +1,30 @@
 # Krajowy monitoring sprawności fizycznej polskich uczniów
 
-**AI4EDU-SPORT Research Lab | Projekt WF z AWF**
+**AI4EDU-SPORT Research Lab | Projekt „WF z AWF”**
 
-Materiały uzupełniające do raportu badawczego dotyczącego monitoringu sprawności fizycznej na podstawie danych programu Sportowe Talenty.
+Elektroniczne materiały uzupełniające do raportu badawczego dotyczącego monitoringu sprawności fizycznej uczniów na podstawie danych Ewidencji „Sportowe Talenty” (2024–2025). Repozytorium jest suplementem naukowym do raportu, a nie publiczną bazą uczniów ani oficjalnym systemem administracyjnym.
 
-Repozytorium będzie zawierało wybrane, zweryfikowane materiały uzupełniające do raportu badawczego. Nie jest archiwum całego projektu ani publiczną bazą danych uczniów.
-
-**Status:** Trwa przygotowanie struktury. Wyniki liczbowe zostaną dodane po zakończeniu ich weryfikacji.
+[English version](README.md)
 
 ## Materiały uzupełniające
 
-| Sekcja | Zawartość |
-| --- | --- |
-| [S1 – Normy centylowe](01_Centile_References/README.md) | Szczegółowe tabele centylowe, parametry i diagnostyka modeli GAMLSS oraz instrukcje korzystania z wartości referencyjnych. |
-| [S2 – Kryteria zdrowotne](02_Health_Criteria/README.md) | Szczegółowe zagregowane wyniki oceny sprawności względem kryteriów zdrowotnych. |
-| [S3 – Analizy podłużne](03_Longitudinal_Tracking/README.md) | Wyniki analiz zmian i stabilności sprawności w obserwacji rocznej. |
-| [S4 – Kompletność danych](04_Data_Completeness/README.md) | Zagregowane wyniki dotyczące kompletności danych i zasięgu monitoringu. |
+| Materiał | Zawartość |
+|---|---|
+| [S1 – Normy i siatki centylowe](01_Centile_References/README.md) | Cztery próby, obie płcie, 19 centyli modelowych, trzy siatki wieku, dzienne parametry GAMLSS, progi operacyjne, diagnostyka oraz ryciny wektorowe. |
+| [S2 – Kryteria zdrowotne](02_Health_Criteria/README.md) | Zagregowane wyniki beep testu i skoku w dal z miejsca, przekroje wieku, płci i województwa, statystyki opisowe, standaryzacja, modele i wybrane analizy wrażliwości. |
+| [S3 – Analizy podłużne](03_Longitudinal_Tracking/README.md) | Jednoroczny tracking beep testu – zmiana, przejścia, stabilność pozycji i analiza wrażliwości IPW w kompletnej kohorcie. |
+| [S4 – Kompletność danych](04_Data_Completeness/README.md) | Pokrycie i kompletność poprawnych wyników beep testu i skoku w dal w latach 2024–2025. |
 
-## Ochrona danych
+## Ochrona danych i interpretacja
 
-W repozytorium nie będą publikowane dane jednostkowe dzieci, indywidualne wyniki pomiarów, identyfikatory uczniów, daty urodzenia ani dane umożliwiające odtworzenie indywidualnych przebiegów pomiarów. Udostępniane będą wyłącznie zweryfikowane, odpowiednio zagregowane wyniki i materiały referencyjne.
+Nie udostępnia się danych jednostkowych dzieci, identyfikatorów uczniów lub szkół, dat urodzenia, indywidualnych pomiarów ani rekordów podłużnych. Publikacja agregatów nie umożliwia pełnej replikacji obliczeń wymagających chronionych danych źródłowych.
 
-Materiały uzupełniające nie zapewniają pełnej replikacji obliczeń wymagających dostępu do chronionych danych źródłowych.
+Normy centylowe, wyniki oceny kryterialnej i analizy podłużne wykorzystują odrębne populacje. Nie należy utożsamiać ich liczebności. Główne porównanie 2024–2025 zachowuje populacje publikacyjne; bardziej restrykcyjny wariant rozstrzygania konfliktu płci przedstawiono oddzielnie w S2.
 
-## Cytowanie i warunki wykorzystania
+[Słownik kodów województw](REGION_CODES.md). Pliki CSV: UTF-8, separator przecinek. Wybrane tabele przepisane ze źródłowych raportów polskojęzycznych zachowują przecinek dziesiętny oraz dokładność prezentacji.
 
-Pełny opis bibliograficzny raportu, autorstwo, wersja, DOI (jeżeli zostanie nadany) i warunki licencyjne zostaną uzupełnione po ich potwierdzeniu. Niniejszy plik nie udziela licencji na ponowne wykorzystanie materiałów.
+## Cytowanie i wykorzystanie
 
-**English version:** [README.md](README.md)
+Zalecane jest cytowanie raportu badawczego, wskazanie AI4EDU-SPORT Research Lab i projektu „WF z AWF”, numeru suplementu i rewizji repozytorium. Dla norm centylowych należy dodatkowo podać wersję modeli `ST2025_B4e6_v1` i populację referencyjną `ST2025_B4e3_v1`. Pełny opis bibliograficzny, DOI oraz uzgodnione warunki ponownego wykorzystania zostaną dodane po ich potwierdzeniu.
+
+Pakiet przygotowano jako prywatną wersję do zatwierdzenia (31 grudnia 2026 r.). Udostępnienie publiczne wymaga ostatecznego uzgodnienia z raportem oraz zgody na publikację. [Sumy kontrolne plików](SHA256SUMS.txt).
