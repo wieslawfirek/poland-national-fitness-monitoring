@@ -19,7 +19,7 @@ Elektroniczne materiały uzupełniające do raportu badawczego dotyczącego moni
 
 Nie udostępnia się danych jednostkowych dzieci, identyfikatorów uczniów lub szkół, dat urodzenia, indywidualnych pomiarów ani rekordów podłużnych. Publikacja agregatów nie umożliwia pełnej replikacji obliczeń wymagających chronionych danych źródłowych.
 
-Normy centylowe, wyniki oceny kryterialnej i analizy podłużne wykorzystują odrębne populacje. Nie należy utożsamiać ich liczebności. Główne porównanie 2024–2025 zachowuje populacje publikacyjne; bardziej restrykcyjny wariant rozstrzygania konfliktu płci przedstawiono oddzielnie w S2.
+Normy centylowe, wyniki oceny kryterialnej i analizy podłużne wykorzystują odrębne populacje. Nie należy utożsamiać ich liczebności. Porównanie 2024–2025 zachowuje populacje publikacyjne.
 
 [Słownik kodów województw](REGION_CODES.md). Pliki CSV: UTF-8, separator przecinek. Wybrane tabele przepisane ze źródłowych raportów polskojęzycznych zachowują przecinek dziesiętny oraz dokładność prezentacji.
 

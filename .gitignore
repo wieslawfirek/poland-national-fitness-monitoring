@@ -51,9 +51,6 @@ venv/
 !/02_Health_Criteria/beep_model_fit_2025.csv
 !/02_Health_Criteria/beep_regional_standardized_2025.csv
 !/02_Health_Criteria/beep_standard_weights.csv
-!/02_Health_Criteria/sensitivity_strict_sex_annual.csv
-!/02_Health_Criteria/sensitivity_strict_sex_differences.csv
-!/02_Health_Criteria/sensitivity_strict_sex_standardization.csv
 !/02_Health_Criteria/slj_age_sex_region_2025.csv
 !/02_Health_Criteria/slj_descriptive_2025.csv
 !/02_Health_Criteria/slj_health_thresholds.csv

@@ -23,10 +23,6 @@ The year comparison uses direct age–sex standardization with weights from the 
 
 Regional 2025 standardization uses the 20 national eligible age–sex weights for 2025, not the combined-year weights. Unknown region is included in national totals. The age–sex logistic model (M2) is saturated for the 20 age–sex groups, with girls aged 10 as the reference; the model comparison M2 vs M1 gives LR chi-square(9) = 8126.90 (p < 0.001). Tables from the final Polish supplements retain displayed precision. Contrasts compare different age groups, not individual ageing.
 
-### Sensitivity: stricter conflict-of-sex rule
-
-The separate [annual sensitivity](sensitivity_strict_sex_annual.csv), [standardization sensitivity](sensitivity_strict_sex_standardization.csv) and [between-year difference CIs](sensitivity_strict_sex_differences.csv) use the independently replicated strict rule: conflicting valid sex codes across tests are treated as unknown. In 2025 this excludes three pupils with known status in the primary population, including one meeting the criterion (N=2,715,124; numerator=1,340,220). Both versions round to 49.36%. The sensitivity uses its own weights; the shared-ID covariance CIs in this file must not be relabelled as CIs for the primary population. They are conditional working intervals, with no school-clustering or missingness adjustment.
-
 ## Standing long jump (SLJ), 2025
 
 - [Age × sex × region cells](slj_age_sex_region_2025.csv), [descriptive statistics](slj_descriptive_2025.csv) (national, sex and age–sex; the full age–sex table corresponds to the requested descriptive report table).
@@ -44,4 +40,4 @@ IPW addresses observed selection under assumptions about the missingness mechani
 - pct = percentage, pp = percentage points; CI/PU = confidence interval; CC = complete case; IPW = inverse probability weighting; MNAR = missing not at random; OR = odds ratio; SE = standard error.
 - CSVs preserve original numerical precision where available. Tables extracted from Polish documents retain decimal commas and combined interval strings. `prog` = criterion, `brak` = missing, `woj` = region, `plec` = sex.
 
-Sources: verified 2024 beep results, retained 2025 publication tables, final SLJ 2025 analysis, final completeness package and strict-rule replication as sensitivity. No audit archives, technical logs, local paths or record identifiers are distributed.
+Sources: verified 2024 beep results, retained 2025 publication tables, final SLJ 2025 analysis, and final completeness package. No audit archives, technical logs, local paths or record identifiers are distributed.

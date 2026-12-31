@@ -21,7 +21,7 @@ The repository provides selected aggregated results, reference values and docume
 
 - No individual-level records, school/student identifiers, dates of birth, individual results or linked longitudinal records are distributed.
 - Each module uses its documented population and denominator. Reference modelling, complete-case criterion analyses, and longitudinal tracking are distinct analyses; sample sizes need not be identical.
-- The 2024 and 2025 primary beep-test cross-sections use the retained publication populations. An explicitly labelled stricter sex-conflict sensitivity analysis is separate.
+- The 2024 and 2025 beep-test cross-sections use the retained publication populations.
 - Regional codes: [TERYT code dictionary](REGION_CODES.md). CSV files use UTF-8 and a comma separator; selected supplementary tables transcribed from Polish reports retain decimal commas and reported precision.
 
 ## Citation and use
